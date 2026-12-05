@@ -1,0 +1,6 @@
+logs/*
+!logs/.htaccess
+!logs/.gitignore
+cache/*
+!cache/.htaccess
+!cache/.gitignore
