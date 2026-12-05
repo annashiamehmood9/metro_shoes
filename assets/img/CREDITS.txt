@@ -1,0 +1,11 @@
+Metro Shoes prototype - image credits
+
+All product images (assets/img/*.jpg) and scene images (assets/img/scenes/*.jpg) are 3D studio renders
+made for this prototype with three.js (MIT licence). The shoes, bags and accessories were modelled for
+Metro Shoes; no stock photographs are used.
+
+Court Sneakers (sh-snkr-01.jpg and the shoes banner) uses the "MaterialsVariantsShoe" glTF sample model,
+(c) 2021 Shopify Inc., licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),
+from the Khronos glTF Sample Assets. Changes: recoloured to white leather, re-lit and rendered.
+
+Replace any product image with a real photograph in Staff > Products > (product code) > Replace image.
